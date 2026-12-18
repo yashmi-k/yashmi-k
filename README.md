@@ -96,3 +96,10 @@ Python application for analysing traffic data and visualising results.
 ---
 
 ⭐ Thanks for visiting my profile!
+
+
+## 🛠️ Languages and Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,python,javascript,html,css,react,nodejs,spring,mysql,mongodb,git,github,vscode" />
+</p>
